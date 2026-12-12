@@ -2,7 +2,13 @@
 
 **Competitive Programming Problem Integrity Engine** — *Find the flaws before the contestants do.*
 
-VERDICT is a pre-publication integrity studio for competitive programming authors, setters, and testers. It audits problem statements, constraints, reference solutions, editorials, sample cases, and candidate/oracle pairs in one revision-bound instrument with deterministic provenance.
+**Live App (GitHub Pages):** https://kamilahmadhashmi.github.io/verdict/
+
+## Problem Statement (HOLOCRON 2026 — PS 3)
+
+Competitive programming problems frequently suffer from subtle pre-publication defects—ambiguous statements, mismatched constraints, incomplete editorials, weak sample cases, or missing edge-case tests that fail to catch buggy or sub-optimal solutions. Once a contest goes live, these flaws undermine fairness and force mid-contest clarifications or rejudging.
+
+**VERDICT** is an integrated pre-publication integrity studio that audits a complete problem package (statement, constraints, reference implementation, editorial, samples, suite tests, and optional candidate/oracle solutions) in one revision-bound instrument. It verifies statement consistency, validates constraints and complexity, executes samples and differential test suites in an isolated Python 3 runner (Judge0 CE), and produces a deterministic, provenance-backed **Verdict Dossier** separating verified runtime evidence from model-assisted concerns.
 
 ## Key Capabilities
 
